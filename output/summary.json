@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-28 07:57:45 UTC",
-  "total_unique": 26277,
+  "updated": "2026-11-28 20:13:57 UTC",
+  "total_unique": 26366,
   "sources_total": 15,
   "sources_ok": 14,
   "files": {
-    "configs.txt": 26277,
-    "configs_vless_vmess.txt": 24937,
-    "vless.txt": 24071,
-    "vmess.txt": 866,
-    "trojan.txt": 390,
-    "ss.txt": 845,
+    "configs.txt": 26366,
+    "configs_vless_vmess.txt": 24998,
+    "vless.txt": 24209,
+    "vmess.txt": 789,
+    "trojan.txt": 376,
+    "ss.txt": 876,
     "ssr.txt": 1,
     "hysteria.txt": 5,
-    "hysteria2.txt": 99
+    "hysteria2.txt": 110
   }
 }
