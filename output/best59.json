@@ -1,302 +1,302 @@
 {
   "tested": 800,
-  "passed": 282,
+  "passed": 393,
   "selected": 59,
   "nodes": [
     {
-      "latency_ms": 56.4,
-      "address": "169.197.142.22",
-      "port": 18000
-    },
-    {
-      "latency_ms": 99.6,
+      "latency_ms": 34.5,
       "address": "67.220.73.247",
       "port": 443
     },
     {
-      "latency_ms": 100.2,
-      "address": "67.220.73.247",
-      "port": 443
-    },
-    {
-      "latency_ms": 102.1,
-      "address": "216.106.178.169",
-      "port": 19999
-    },
-    {
-      "latency_ms": 107.2,
-      "address": "38.145.220.193",
-      "port": 443
-    },
-    {
-      "latency_ms": 109.9,
+      "latency_ms": 41.8,
       "address": "108.181.88.2",
       "port": 443
     },
     {
-      "latency_ms": 121.3,
-      "address": "84.17.41.2",
-      "port": 18000
+      "latency_ms": 64.4,
+      "address": "67.220.73.178",
+      "port": 19999
     },
     {
-      "latency_ms": 130.9,
-      "address": "23.162.200.198",
-      "port": 18000
+      "latency_ms": 64.8,
+      "address": "92.113.194.9",
+      "port": 19999
     },
     {
-      "latency_ms": 132.0,
+      "latency_ms": 65.9,
+      "address": "67.220.73.247",
+      "port": 443
+    },
+    {
+      "latency_ms": 69.7,
+      "address": "216.122.186.18",
+      "port": 19999
+    },
+    {
+      "latency_ms": 70.8,
+      "address": "185.215.132.9",
+      "port": 19999
+    },
+    {
+      "latency_ms": 71.5,
       "address": "38.107.226.140",
       "port": 19999
     },
     {
-      "latency_ms": 144.6,
-      "address": "198.98.53.130",
-      "port": 443
+      "latency_ms": 71.6,
+      "address": "38.22.17.129",
+      "port": 19999
     },
     {
-      "latency_ms": 150.4,
-      "address": "38.91.107.49",
-      "port": 18000
+      "latency_ms": 72.4,
+      "address": "142.214.215.218",
+      "port": 19999
     },
     {
-      "latency_ms": 152.0,
-      "address": "38.91.107.49",
-      "port": 18000
-    },
-    {
-      "latency_ms": 152.0,
+      "latency_ms": 75.8,
       "address": "138.197.89.234",
       "port": 28960
     },
     {
-      "latency_ms": 153.2,
-      "address": "38.91.107.49",
-      "port": 18000
+      "latency_ms": 76.3,
+      "address": "38.99.82.34",
+      "port": 443
     },
     {
-      "latency_ms": 153.3,
-      "address": "38.110.1.246",
-      "port": 18000
-    },
-    {
-      "latency_ms": 153.4,
-      "address": "193.151.160.9",
+      "latency_ms": 81.9,
+      "address": "38.107.226.140",
       "port": 19999
     },
     {
-      "latency_ms": 153.5,
-      "address": "38.91.107.49",
-      "port": 18000
+      "latency_ms": 82.2,
+      "address": "23.154.136.130",
+      "port": 19999
     },
     {
-      "latency_ms": 155.9,
-      "address": "38.91.107.49",
-      "port": 18000
+      "latency_ms": 82.5,
+      "address": "137.184.89.151",
+      "port": 19999
     },
     {
-      "latency_ms": 157.8,
-      "address": "38.91.107.49",
-      "port": 18000
+      "latency_ms": 87.5,
+      "address": "176.116.32.18",
+      "port": 19999
     },
     {
-      "latency_ms": 167.2,
+      "latency_ms": 91.0,
       "address": "149.40.57.134",
       "port": 19999
     },
     {
-      "latency_ms": 176.2,
-      "address": "38.110.1.246",
-      "port": 18000
+      "latency_ms": 93.5,
+      "address": "193.151.160.9",
+      "port": 19999
     },
     {
-      "latency_ms": 187.9,
-      "address": "84.17.41.2",
-      "port": 18000
+      "latency_ms": 93.6,
+      "address": "193.151.160.9",
+      "port": 19999
     },
     {
-      "latency_ms": 202.9,
+      "latency_ms": 93.8,
+      "address": "67.220.74.86",
+      "port": 19999
+    },
+    {
+      "latency_ms": 96.9,
+      "address": "23.108.41.71",
+      "port": 19999
+    },
+    {
+      "latency_ms": 98.2,
+      "address": "149.40.57.134",
+      "port": 19999
+    },
+    {
+      "latency_ms": 105.9,
+      "address": "149.40.57.133",
+      "port": 19999
+    },
+    {
+      "latency_ms": 115.4,
+      "address": "198.98.53.130",
+      "port": 443
+    },
+    {
+      "latency_ms": 116.3,
+      "address": "173.244.56.6",
+      "port": 443
+    },
+    {
+      "latency_ms": 120.2,
       "address": "38.91.107.49",
       "port": 18000
     },
     {
-      "latency_ms": 233.8,
-      "address": "45.144.112.55",
+      "latency_ms": 121.1,
+      "address": "173.244.56.9",
       "port": 443
     },
     {
-      "latency_ms": 270.9,
-      "address": "188.114.98.0",
+      "latency_ms": 121.2,
+      "address": "38.91.107.49",
+      "port": 18000
+    },
+    {
+      "latency_ms": 125.4,
+      "address": "38.91.107.49",
+      "port": 18000
+    },
+    {
+      "latency_ms": 126.6,
+      "address": "38.145.220.193",
       "port": 443
     },
     {
-      "latency_ms": 277.2,
-      "address": "198.244.201.129",
+      "latency_ms": 127.9,
+      "address": "162.251.62.31",
       "port": 19999
     },
     {
-      "latency_ms": 280.7,
-      "address": "108.181.122.170",
-      "port": 443
+      "latency_ms": 128.6,
+      "address": "176.116.34.18",
+      "port": 19999
     },
     {
-      "latency_ms": 282.3,
+      "latency_ms": 140.4,
+      "address": "67.220.70.102",
+      "port": 19999
+    },
+    {
+      "latency_ms": 145.9,
+      "address": "149.40.57.135",
+      "port": 19999
+    },
+    {
+      "latency_ms": 147.2,
+      "address": "188.208.51.18",
+      "port": 19999
+    },
+    {
+      "latency_ms": 159.5,
+      "address": "185.116.172.18",
+      "port": 19999
+    },
+    {
+      "latency_ms": 160.4,
+      "address": "38.91.107.49",
+      "port": 18000
+    },
+    {
+      "latency_ms": 163.1,
+      "address": "84.17.41.2",
+      "port": 18000
+    },
+    {
+      "latency_ms": 165.2,
+      "address": "84.17.41.2",
+      "port": 18000
+    },
+    {
+      "latency_ms": 200.8,
       "address": "149.40.57.135",
       "port": 52014
     },
     {
-      "latency_ms": 286.1,
-      "address": "45.144.112.55",
-      "port": 443
+      "latency_ms": 204.5,
+      "address": "198.244.201.129",
+      "port": 19999
     },
     {
-      "latency_ms": 287.3,
+      "latency_ms": 209.3,
+      "address": "198.244.201.129",
+      "port": 19999
+    },
+    {
+      "latency_ms": 219.1,
+      "address": "198.244.202.215",
+      "port": 19999
+    },
+    {
+      "latency_ms": 226.3,
       "address": "108.181.122.170",
       "port": 443
     },
     {
-      "latency_ms": 287.6,
-      "address": "198.244.167.206",
-      "port": 8388
-    },
-    {
-      "latency_ms": 291.4,
-      "address": "185.176.204.18",
-      "port": 19999
-    },
-    {
-      "latency_ms": 296.0,
-      "address": "45.144.112.55",
-      "port": 443
-    },
-    {
-      "latency_ms": 297.4,
-      "address": "141.98.101.179",
-      "port": 443
-    },
-    {
-      "latency_ms": 297.6,
-      "address": "141.98.101.182",
-      "port": 443
-    },
-    {
-      "latency_ms": 298.4,
-      "address": "141.98.101.179",
-      "port": 443
-    },
-    {
-      "latency_ms": 301.2,
-      "address": "185.176.204.18",
-      "port": 19999
-    },
-    {
-      "latency_ms": 304.0,
-      "address": "64.188.98.2",
-      "port": 8444
-    },
-    {
-      "latency_ms": 304.2,
-      "address": "82.38.31.187",
-      "port": 8080
-    },
-    {
-      "latency_ms": 304.4,
-      "address": "141.98.101.181",
-      "port": 443
-    },
-    {
-      "latency_ms": 304.5,
-      "address": "5.8.34.93",
-      "port": 8444
-    },
-    {
-      "latency_ms": 306.2,
-      "address": "193.29.139.234",
-      "port": 8080
-    },
-    {
-      "latency_ms": 306.9,
+      "latency_ms": 228.4,
       "address": "66.163.117.245",
       "port": 443
     },
     {
-      "latency_ms": 307.2,
-      "address": "82.38.31.156",
-      "port": 8080
+      "latency_ms": 230.9,
+      "address": "151.241.19.29",
+      "port": 19999
     },
     {
-      "latency_ms": 307.2,
-      "address": "82.38.31.35",
-      "port": 8080
-    },
-    {
-      "latency_ms": 307.4,
-      "address": "82.38.31.46",
-      "port": 8080
-    },
-    {
-      "latency_ms": 307.8,
-      "address": "141.98.101.178",
+      "latency_ms": 231.0,
+      "address": "108.181.122.170",
       "port": 443
     },
     {
-      "latency_ms": 308.5,
-      "address": "141.98.101.178",
-      "port": 443
+      "latency_ms": 231.5,
+      "address": "151.241.19.36",
+      "port": 19999
     },
     {
-      "latency_ms": 308.6,
-      "address": "82.38.31.185",
+      "latency_ms": 234.9,
+      "address": "82.38.31.62",
       "port": 8080
     },
     {
-      "latency_ms": 309.3,
-      "address": "82.38.31.165",
+      "latency_ms": 235.3,
+      "address": "95.155.131.99",
+      "port": 19999
+    },
+    {
+      "latency_ms": 235.9,
+      "address": "141.98.101.182",
       "port": 443
     },
     {
-      "latency_ms": 310.4,
+      "latency_ms": 237.1,
+      "address": "82.38.31.212",
+      "port": 8080
+    },
+    {
+      "latency_ms": 237.5,
       "address": "141.98.101.179",
       "port": 443
     },
     {
-      "latency_ms": 310.7,
-      "address": "82.38.31.49",
+      "latency_ms": 237.7,
+      "address": "82.38.31.219",
       "port": 8080
     },
     {
-      "latency_ms": 311.6,
-      "address": "82.38.31.202",
-      "port": 8080
-    },
-    {
-      "latency_ms": 313.1,
-      "address": "82.38.31.214",
-      "port": 8080
-    },
-    {
-      "latency_ms": 313.7,
-      "address": "82.38.31.207",
-      "port": 8080
-    },
-    {
-      "latency_ms": 313.8,
+      "latency_ms": 238.0,
       "address": "82.38.31.199",
       "port": 8080
     },
     {
-      "latency_ms": 314.5,
-      "address": "82.38.31.157",
-      "port": 8080
-    },
-    {
-      "latency_ms": 314.8,
+      "latency_ms": 238.0,
       "address": "82.38.31.156",
       "port": 8080
     },
     {
-      "latency_ms": 315.0,
-      "address": "82.38.31.199",
+      "latency_ms": 239.3,
+      "address": "82.38.31.208",
       "port": 8080
+    },
+    {
+      "latency_ms": 239.4,
+      "address": "158.173.196.73",
+      "port": 19999
+    },
+    {
+      "latency_ms": 239.8,
+      "address": "82.38.31.162",
+      "port": 443
     }
   ]
 }
